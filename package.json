@@ -1,0 +1,21 @@
+{
+  "name": "distributed-kv-raft-lab",
+  "version": "1.0.0",
+  "type": "module",
+  "private": false,
+  "description": "A deterministic Raft-style replicated key-value store for distributed systems interviews.",
+  "scripts": {
+    "test": "node --test",
+    "demo": "node src/demo.js"
+  },
+  "keywords": [
+    "raft",
+    "distributed-systems",
+    "key-value-store",
+    "consensus",
+    "system-design"
+  ],
+  "author": "",
+  "license": "MIT"
+}
+
